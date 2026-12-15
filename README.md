@@ -1,7 +1,7 @@
 ### José Rafael
 
 A back-end engineer trying to create resilient and fault-tolerant systems in the 
-vast ocean of distributed computing.
+vast ocean of distributed computing. - AI Engineering migration??
 
 
 Fun Facts
