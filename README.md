@@ -5,6 +5,7 @@ vast ocean of distributed computing.
 
 
 Fun Facts
+* playing here [jhermoso](https://jrhermoso.dev/)
 * I write Go, c#, Node and Rust code
 * I like to contribute to open source projecsts
 * I make some [YouTubes](https://www.youtube.com/channel/UCjmb7pHB-XSTBcb58oa8Big) 
